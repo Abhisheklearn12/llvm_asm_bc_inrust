@@ -1,4 +1,4 @@
-### I Leanrnt to use "+nightly", asm (assembly), llvm-ir (llvm intermediate representation), llvm-bc (llvm bytecode).
+### I Learnt to use "+nightly", asm (assembly), llvm-ir (llvm intermediate representation), llvm-bc (llvm bytecode).
 
 #### 1. If you really want no warning, emit each format separately:
 ```
@@ -10,5 +10,5 @@
 ```
 rustc +nightly -C opt-level=3 -C target-cpu=native --emit=llvm-ir,asm,llvm-bc -o target/main src/main.rs
 
-(Note: I would give some warning, ignore this, it's just for files and nothing to worry)
+(Note: It would give some warning, ignore this, it's just for files and nothing to worry)
 ```
